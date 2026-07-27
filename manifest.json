@@ -1,0 +1,17 @@
+{
+"name": "ReefSmart 珊瑚礁生態與智慧海水缸 App",
+"short_name": "ReefSmart",
+"description": "公子小丑魚與海葵流體共生動態、螢光演色與智慧海水缸三大元素監控系統",
+"start_url": "./index.html",
+"display": "standalone",
+"background_color": "#08031a",
+"theme_color": "#3b82f6",
+"orientation": "portrait",
+"icons": [
+{
+"src": "data:image/svg+xml;utf8,🐠",
+"sizes": "192x192 512x512",
+"type": "image/svg+xml"
+}
+]
+}
